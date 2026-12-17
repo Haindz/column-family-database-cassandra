@@ -1,0 +1,18 @@
+services:
+  cassandra:
+    image: cassandra:4.1
+    container_name: cassandra-iot
+    ports:
+      - "9042:9042"
+    environment:
+      - CASSANDRA_CLUSTER_NAME=SmartBuildingCluster
+      - CASSANDRA_DC=dc1
+      - CASSANDRA_ENDPOINT_SNITCH=GossipingPropertyFileSnitch
+      - MAX_HEAP_SIZE=1536M
+      - HEAP_NEWSIZE=384M
+
+    volumes:
+      - cassandra_data:/var/lib/cassandra
+
+volumes:
+  cassandra_data:
