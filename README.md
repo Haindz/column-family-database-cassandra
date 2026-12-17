@@ -18,7 +18,6 @@ proyek-cassandra-iot/
 ├── 01_inventory.py                  # Inventarisasi awal, missing values, & duplikat CSV
 ├── 02_ingest.py                     # Unpivot CSV, single-partition UNLOGGED BATCH, & benchmark tulis
 ├── 03_validate_and_queries.py       # Validasi jumlah baris, kueri operator, uji khusus, & benchmark baca
-├── LAPORAN.md                       # Laporan teknis lengkap
 └── README.md
 ```
 
